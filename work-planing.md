@@ -1,13 +1,18 @@
 # work planing
 
-## Init. Projekt
+## init. project (domu)
+- gradle projects (server-domain, bot-domain, bot-tomcat, server-tomcat, reactive-tomcat)
+- CI
+## viewer (ralo,lezu)
+- Hallo Welt (with update)
 
-## viewer
+## game server domain (yast)
 
-## game server domain
+## bot domain --> on hold
 
-## bot domain
+## server client communication (aalb)
+- Rest-bidirektional
 
-## server client communication
-
-## reactive (akka)
+## reactive (akka) (luho)
+- Nebenläufigkeit
+- Spring / akka
