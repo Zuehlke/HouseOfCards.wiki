@@ -1,6 +1,6 @@
 Welcome to the HouseOfCards wiki!
 
-* The first game and the rules
+* The rule of the [simple poker](https://github.com/Zuehlke/HouseOfCards/wiki/game-rules)
 * workplaning
 * knowlage base
 
