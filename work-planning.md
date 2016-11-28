@@ -5,6 +5,10 @@
 
 ### game server domain (yast, lezu)
 * Getting messages, changing state and responding with a new message
+* Logging
+* Implement raise limit (ignored atm)
+* What happens when a match is over? (implement class WinningStrategy)
+* Implement concrete events of notifier
 
 ### REST (aalb)
 * Processing first REST calls up to the engine and back with AKKA
