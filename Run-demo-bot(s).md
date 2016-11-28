@@ -15,4 +15,4 @@ Start the game-engine with the following commands:
 
 As soon as the game-engine receives two registrations it will broadcast a GameEvent message telling the bots to start the game. Upon receiving the GameEvent message both bots will acknowledge the reception and shutdown.
 
-
+![](https://github.com/Zuehlke/HouseOfCards/blob/master/screenshots/arguments-test-bot.PNG)
