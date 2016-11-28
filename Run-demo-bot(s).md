@@ -9,7 +9,7 @@ Start the game-engine with the following commands:
 3. Select the Intellij IDEA module "bot/bot-server". 
 4. Open the Run menu and select "Run...". 
 5. Select "Edit configuration in the pop-up window. Main class has to be "BotApplication". 
-6. In the field "Program arguments" enter the following arguments: teamA localhost 8081.
+6. In the field "Program arguments" enter the following arguments: teamA localhost 8081. (see screenshot)
 7. Click "Run". This will start a bot that registers itself at the game-engine and listens on the TCP http://localhost:8081
 8. Repeat steps 4-7 to start a second bot that listens on port 8082 by providing the corresponding argument.
 
