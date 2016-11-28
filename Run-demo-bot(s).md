@@ -3,7 +3,9 @@ In order to smoke test the game-engine (competition runner) we provide two bots 
 
 Start the game-engine with the following commands: 
 1. Change to the directory. HouseOfCards/game-engine/game-server
+
 2. run the command: gradle run. This will start the game-engine listening on TCP port 8080 on your local host.
+
 3. Select the Intellij IDEA module "bot/bot-server". 
 4. Open the Run menu and select "Run...". 
 5. Select "Edit configuration in the pop-up window. Main class has to be "BotApplication". 
