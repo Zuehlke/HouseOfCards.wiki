@@ -1,5 +1,8 @@
 Welcome to the HouseOfCards wiki!
 
+* Project Management
+  * [Continuous Integration](https://github.com/Zuehlke/HouseOfCards/wiki/CI)
+  * [Task Management](https://github.com/Zuehlke/HouseOfCards/wiki/Task-Management)
 * Responsibilities of Modules
   * [bot-domain](https://github.com/Zuehlke/HouseOfCards/wiki/bot-domain)
   * [bot-server](https://github.com/Zuehlke/HouseOfCards/wiki/bot-server)
