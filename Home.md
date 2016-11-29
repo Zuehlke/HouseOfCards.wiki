@@ -2,10 +2,10 @@ Welcome to the HouseOfCards wiki!
 
 * Responsibilities of Modules
   * [bot-domain](https://github.com/Zuehlke/HouseOfCards/wiki/bot-domain)
-  * bot-server
-  * game-domain
-  * game-server
-  * game-server-rest
+  * [bot-server](https://github.com/Zuehlke/HouseOfCards/wiki/bot-server)
+  * [game-domain](https://github.com/Zuehlke/HouseOfCards/wiki/game-domain)
+  * [game-server](https://github.com/Zuehlke/HouseOfCards/wiki/game-server)
+  * [game-server-rest](https://github.com/Zuehlke/HouseOfCards/wiki/game-server-rest)
 * Available Games
   * [Noker](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-(Not-Quite-Poker))
 * Knowledge base
