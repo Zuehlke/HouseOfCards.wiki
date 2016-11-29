@@ -13,5 +13,5 @@ Welcome to the HouseOfCards wiki!
   * [Websockets with Spring Boot](https://github.com/Zuehlke/HouseOfCards/wiki/Websockets-with-Spring-Boot)
   * [Build and CI configuration](https://github.com/Zuehlke/HouseOfCards/wiki/Build-and-CI)
 * Archive
-  * [work planning](https://github.com/Zuehlke/HouseOfCards/wiki/work-planning)
+  * [Work Planning](https://github.com/Zuehlke/HouseOfCards/wiki/work-planning)
 
