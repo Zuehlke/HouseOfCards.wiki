@@ -1,7 +1,12 @@
 ## Pseudo sprint 2 (until 29.11.16)
 
 ### bot (luho)
-* sending and recieving messages
+* create a bot to test drive the competition runner (module bot/bot-server)
+* Handle requests from bots in competition runner (NokerController)
+* Players can register for new game (EngineActor)
+* Player are notified wheter registration was successfull
+* Logging in RestController
+* Broadcast game start event to registered bots
 
 ### game server domain (yast, lezu)
 * Getting messages, changing state and responding with a new message
