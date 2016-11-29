@@ -1,7 +1,7 @@
 Welcome to the HouseOfCards wiki!
 
 * Responsibilities of Modules
-  * bot-domain
+  * [bot-domain](https://github.com/Zuehlke/HouseOfCards/wiki/bot-domain)
   * bot-server
   * game-domain
   * game-server
