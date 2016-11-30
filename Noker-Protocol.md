@@ -60,6 +60,19 @@ Content:
 
 ## Bot endpoints
 
+### /match_started
+Content:
+```
+{
+match_players: [
+  {name: "player1", stack: 200},
+  {name: "player2", stack: 200}
+],
+dealer: "player1",
+your_money: 200
+}
+```
+
 ### /yourturn
 Content:
 ```
