@@ -13,8 +13,9 @@ playerName: ...
 ```
 * If playerName is not set in register then a new name is generated and send back to the bot.
 * If playerName is a duplication then a new name is generated/altered and send back to the bot.
-* If hostname or port is not correct, then the player will be anyway registered.
-* If hostname or port is missing then this message will be ignored.
+* If hostname or port is missing then this message will be ignored. (Null or empty doesnt matter)
+* If hostname or especially port (0-65'535) is not correct, then the registration will be ignored.
+* If hostname seems correct (no validation possible) and port is correct, then the player will be registered.
 
 ## Bot endpoints
 
