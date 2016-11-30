@@ -25,3 +25,11 @@ Content:
 playerName: ...
 }
 ```
+
+### /error
+Content:
+```
+{
+"Registration closed"
+}
+```
