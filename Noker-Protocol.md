@@ -52,14 +52,10 @@ Preconditions:
 2. Game started.
 
 ## Game-server endpoints:
-### /register
+### /player_fold
 Content:
 ```
-{
-hostname: ...,
-port: ...,
-playerName: ...
-}
+"asdf": 42
 ```
 
 ## Bot endpoints
