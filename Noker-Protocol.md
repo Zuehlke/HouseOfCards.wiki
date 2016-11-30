@@ -7,7 +7,7 @@ Preconditions:
 1. Registration is open.
 
 ## Game-server endpoints:
-### register
+### /register
 Content:
 ```
 {
@@ -44,7 +44,8 @@ Content:
 "Registration closed"
 }
 ```
-* Game events
+# Game events
+
 Preconditions:
 
 1. Registration is closed.
