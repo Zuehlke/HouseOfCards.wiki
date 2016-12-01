@@ -7,14 +7,14 @@ There are four categories of labels: task type, responsibility, issue type, and 
 Task types represent the different kinds of work. They help in structuring and prioritizing tasks.
 These are the different task types:
 * **bug**
-* documentation
+* **documentation**
   * maintaining this Wiki and code documentation
-* enhancement
+* **enhancement**
   * generally speaking, enhancement are optimizations representing NFRs
-* feature
+* **feature**
   * generally speaking, enhancement are implementations of FRs
-* refactoring
+* **refactoring**
   * refactorings don't change the behavior of the system, they simply make the code cleaner
-* requirement
+* **requirement**
   * requirement analysis
-* testing
+* **testing**
