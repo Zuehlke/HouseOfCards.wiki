@@ -136,6 +136,21 @@ NO CONTENT
 }
 ```
 
+### /showdown
+Content:
+```
+{
+cards: [
+{player1: 6, 8},
+{player2: 11, 13}
+]
+}
+```
+
+Use-cases:
+
+1. Showdown is only send when after the second round there is more than one round_player left.
+
 ### /match_finished
 Content:
 ```
