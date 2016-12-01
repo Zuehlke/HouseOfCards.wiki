@@ -31,3 +31,13 @@ These tags usually represent a module of the system (see _Responsibilities of Mo
   * module that is responsible for user and team management (doesn't yet exist as of today)
 * **web-view**
   * JavaScript component to show the game – located in the static resources of game-server
+
+## Issue Type (white)
+When a GitHub issue doesn't represent a task, it is assigned an issue type:
+* **discussion**
+  * if the issue itself is a discussion and not a task (yet)
+* **duplicate**
+* **question**
+* **suggestion**
+* **wontfix**
+  * an issue or a suggestion that won't make it to the backlog
