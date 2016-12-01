@@ -6,7 +6,7 @@ There are four categories of labels: task type, responsibility, issue type, and 
 ## Task Type (orange)
 Task types represent the different kinds of work. They help in structuring and prioritizing tasks.
 These are the different task types:
-* bug
+* **bug**
 * documentation
   * maintaining this Wiki and code documentation
 * enhancement
