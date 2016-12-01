@@ -136,6 +136,15 @@ NO CONTENT
 }
 ```
 
+### /match_finished
+Content:
+```
+{
+pot: 840,
+winners: [player1]
+}
+```
+
 Use-cases:
 
 1. If a player that is not the active player sends a message, that message is ignored. -> no response.
