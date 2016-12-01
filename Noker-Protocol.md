@@ -66,10 +66,23 @@ Content:
 {
 match_players: [
   {name: "player1", stack: 200},
-  {name: "player2", stack: 200}
+  {name: "player2", stack: 200},
+  {name: "player3", stack: 200}
 ],
 dealer: "player1",
 your_money: 200
+}
+```
+
+### /round_started
+Content:
+```
+{
+round_number: 1,
+round_players: [
+   {name: player1},
+   {name: player2}
+]
 }
 ```
 
