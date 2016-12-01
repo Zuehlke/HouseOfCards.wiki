@@ -130,6 +130,7 @@ player: "player1"
 Use-cases:
 
 1. If a player that is not the active player sends a message, then a error message will be returned.
+1. If a player returns an invalid amount ...
 
 ### /error
 Content:
