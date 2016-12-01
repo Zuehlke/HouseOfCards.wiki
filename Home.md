@@ -1,6 +1,7 @@
 # Requirements
-## Available Games
-* [Noker](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-(Not-Quite-Poker))
+## Noker Game
+* [Rules](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-(Not-Quite-Poker))
+* [Protocol for Bots](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-Protocol)
 
 # Design
 ## Responsibilities of Modules
@@ -15,6 +16,9 @@
 * [Continuous Integration](https://github.com/Zuehlke/HouseOfCards/wiki/CI)
 
 # Appendix
+## Howtos
+* [Run Demo Bot(s)](https://github.com/Zuehlke/HouseOfCards/wiki/Run-demo-bot(s))
+
 ## Knowledge Base
 * [Adding web dependencies (js) to project with maven](https://github.com/Zuehlke/HouseOfCards/wiki/Adding-web-dependencies-to-maven)
 * [Websockets with Spring Boot](https://github.com/Zuehlke/HouseOfCards/wiki/Websockets-with-Spring-Boot)
