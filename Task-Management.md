@@ -1,6 +1,6 @@
 Tasks are managed as [GitHub issues](https://github.com/Zuehlke/HouseOfCards/issues). Additionally, we use [Waffle.io](https://waffle.io/Zuehlke/HouseOfCards) in order to ease the Scrum planning.  
 GitHub commits should usually be linked to the corresponding issue. If a commit resolves an issue, make it clear and automatically close the issue by adding the following to the commit message:
-> resolves #issueNo
+> resolves #issueNo  
 where issueNo is the id of the issue and resolves could be replaced by any of the issue-closing keywords (as defined by GitHub).
 
 # Labels
