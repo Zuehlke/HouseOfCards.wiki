@@ -103,7 +103,7 @@ Content:
 minimum_call: 42,
 pot: 320,
 card: 7,
-not_folded_players: [
+active_players: [
    {name: player1, stack: 200},
    {name: player2, stack: 200}
 ]
