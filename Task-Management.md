@@ -45,7 +45,7 @@ When a GitHub issue doesn't represent a task, it is assigned an issue type:
   * an issue or a suggestion that won't make it to the backlog
 
 ## Status (yellow)
-Status labels are used mostly for Waffle.io.
+Status labels are used mostly for Waffle.io.  
 There are only two status labels but four different statuses. This is explained in detail below.
 * **in progress**
 * **ready**
