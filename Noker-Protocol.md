@@ -80,17 +80,26 @@ Content:
 {
 round_number: 1,
 round_players: [
-   {name: player1},
-   {name: player2}
-]
+   {name: player1, stack: 200},
+   {name: player2, stack: 200}
+],
+round_dealer: "player1"
 }
 ```
+
+"round_dealer" is used when the actual dealer has folded in the first round.
 
 ### /yourturn
 Content:
 ```
 {
-"minimum_call": 42
+minimum_call: 42,
+pot: 320,
+card: 7,
+not_folded_players: [
+   {name: player1, stack: 200},
+   {name: player2, stack: 200}
+]
 }
 ```
 
