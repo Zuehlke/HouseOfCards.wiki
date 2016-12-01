@@ -5,6 +5,7 @@ There are four categories of labels: task type, system area, issue type, and sta
 
 ## Task Type (orange)
 Task types represent the different kinds of work. They help in structuring and prioritizing tasks.
+
 These are the different task types:
 * **bug**
 * **documentation**
@@ -21,6 +22,7 @@ These are the different task types:
 
 ## System Area (blue)
 System area labels are used mostly to make clear which part of the system / team is responsible for the particular task.
+
 These tags usually represent a module of the system (see _Responsibilities of Modules_ in this [Wiki](https://github.com/Zuehlke/HouseOfCards/wiki)):
 * **bot-domain**
 * **bot-server**
@@ -44,8 +46,11 @@ When a GitHub issue doesn't represent a task, it is assigned an issue type:
 
 ## Status (yellow)
 Status labels are used mostly for Waffle.io.
+
 There are only two status labels but four different statuses. This is explained in detail below.
 * **in progress**
 * **ready**
 
 # Waffle.io
+Waffle.io basically just provides a more practical representation of the GitHub issues.
+
