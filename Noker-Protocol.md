@@ -33,7 +33,7 @@ Content:
 {
 infoMessage: "Registration confirmed",
 playerName: ...,
-(maybe here a seed)
+token: 83751
 }
 ```
 
@@ -52,10 +52,17 @@ Preconditions:
 2. Game started.
 
 ## Game-server endpoints:
-### /player_fold
+### /set
 Content:
 ```
-"asdf": 42
+token: 83751,
+amount: 25
+```
+
+### /fold
+Content:
+```
+token: 83751
 ```
 
 ## Bot endpoints
@@ -100,6 +107,23 @@ not_folded_players: [
    {name: player1, stack: 200},
    {name: player2, stack: 200}
 ]
+}
+```
+
+### /player_set
+Content:
+```
+{
+player: "player1",
+amount: 25
+}
+```
+
+### /player_folded
+Content:
+```
+{
+player: "player1"
 }
 ```
 
