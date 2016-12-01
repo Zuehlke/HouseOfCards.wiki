@@ -1,6 +1,7 @@
 # Requirements
 ## Available Games
 * [Noker](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-(Not-Quite-Poker))
+
 # Design
 ## Responsibilities of Modules
 * [bot-domain](https://github.com/Zuehlke/HouseOfCards/wiki/bot-domain)
