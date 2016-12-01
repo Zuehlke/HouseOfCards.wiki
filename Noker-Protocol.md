@@ -100,7 +100,8 @@ round_dealer: "player1"
 Content:
 ```
 {
-minimum_call: 42,
+minimum_set: 42,
+maximum_set: 200,
 pot: 320,
 card: 7,
 active_players: [
@@ -130,7 +131,7 @@ player: "player1"
 Use-cases:
 
 1. If a player that is not the active player sends a message, that message is ignored. -> no response.
-1. If the active player sends an invalid message (invalid set amount or unknown message) then the player automatically folds.
+1. If the active player sends an invalid message (invalid set amount or unknown message) then the player automatically folds (too low amount or too high amount doesn't matter).
 1. If the active player does not response after a predefined period of time, the player automatically folds.
 
 ### /error
