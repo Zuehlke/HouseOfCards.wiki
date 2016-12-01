@@ -56,6 +56,17 @@ Its main features are:
 * assign estimated cost to issue
 * overview over issues divided by status
 
-# Statuses
+## Statuses
 There are four columns in our Waffle.io board—each representing a status:
 * Backlog
+  * issues that aren't assigned the _ready_, nor the _in progress_ label
+  * issues to be tackled at some point
+* Ready
+  * issues with the _ready_ label
+  * issues that are ready to be worked on, i.e. they are prioritized and assigned
+* In Progress
+  * issues with the _in progress_ label
+  * this status is intended to show collaborators that someone is currently working on a particular issue
+* Done
+  * closed issue
+  * the Done category shows issues that have been closed within the last week
