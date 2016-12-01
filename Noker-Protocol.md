@@ -103,7 +103,7 @@ Content:
 minimum_set: 42,
 maximum_set: 200,
 pot: 320,
-card: 7,
+your_cards: 7,
 active_players: [
    {name: player1, stack: 200},
    {name: player2, stack: 200}
