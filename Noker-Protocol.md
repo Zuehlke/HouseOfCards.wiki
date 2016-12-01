@@ -129,8 +129,9 @@ player: "player1"
 
 Use-cases:
 
-1. If a player that is not the active player sends a message, then a error message will be returned.
-1. If a player returns an invalid amount ...
+1. If a player that is not the active player sends a message, that message is ignored. -> no response.
+1. If the active player sends an invalid message (invalid set amount or unknown message) then the player automatically folds.
+1. If the active player does not response after a predefined period of time, the player automatically folds.
 
 ### /error
 Content:
