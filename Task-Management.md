@@ -1,14 +1,14 @@
 Tasks are managed as [GitHub issues](https://github.com/Zuehlke/HouseOfCards/issues). Additionally, we use [Waffle.io](https://waffle.io/Zuehlke/HouseOfCards) in order to ease the Scrum planning.
 
 # Labels
-There are four categories of labels: task type, responsibility, issue type, and status.
+There are four categories of labels: task type, system area, issue type, and status.
 
 ## Task Type (orange)
 Task types represent the different kinds of work. They help in structuring and prioritizing tasks.
 These are the different task types:
 * **bug**
 * **documentation**
-  * maintaining this Wiki and code documentation
+  * maintaining this Wiki (currently the central place for documentation) and code documentation
 * **enhancement**
   * generally speaking, enhancement are optimizations representing NFRs
 * **feature**
@@ -18,3 +18,16 @@ These are the different task types:
 * **requirement**
   * requirement analysis
 * **testing**
+
+## System Area (blue)
+System area tags are used mostly to make clear which part of the system / team is responsible for the particular task.
+These tags usually represent a module of the system (see _Responsibilities of Modules_ in this [Wiki](https://github.com/Zuehlke/HouseOfCards/wiki)):
+* **bot-domain**
+* **bot-server**
+* **game-domain**
+* **game-sever-rest**
+* **game-server**
+* **team**
+  * module that is responsible for user and team management (doesn't yet exist as of today)
+* **web-view**
+  * JavaScript component to show the game – located in the static resources of game-server
