@@ -12,6 +12,7 @@
 # Project Management
 * [Task Management](https://github.com/Zuehlke/HouseOfCards/wiki/Task-Management)
 * [Continuous Integration](https://github.com/Zuehlke/HouseOfCards/wiki/CI)
+
 # Appendix
 ## Knowledge base
 * [Adding web dependencies (js) to project with maven](https://github.com/Zuehlke/HouseOfCards/wiki/Adding-web-dependencies-to-maven)
