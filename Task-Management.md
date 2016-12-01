@@ -21,8 +21,7 @@ These are the different task types:
 * **testing**
 
 ## System Area (blue)
-System area labels are used mostly to make clear which part of the system / team is responsible for the particular task.
-
+System area labels are used mostly to make clear which part of the system / team is responsible for the particular task.  
 These tags usually represent a module of the system (see _Responsibilities of Modules_ in this [Wiki](https://github.com/Zuehlke/HouseOfCards/wiki)):
 * **bot-domain**
 * **bot-server**
