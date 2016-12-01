@@ -8,11 +8,13 @@ Task types represent the different kinds of work. They help in structuring and p
 These are the different task types:
 * bug
 * documentation
+  * maintaining this Wiki and code documentation
 * enhancement
   * generally speaking, enhancement are optimizations representing NFRs
 * feature
   * generally speaking, enhancement are implementations of FRs
 * refactoring
-  * refactoring tasks don't add functionality
+  * refactorings don't change the behavior of the system, they simply make the code cleaner
 * requirement
+  * requirement analysis
 * testing
