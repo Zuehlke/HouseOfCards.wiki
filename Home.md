@@ -9,6 +9,7 @@
 * [game-domain](https://github.com/Zuehlke/HouseOfCards/wiki/game-domain)
 * [game-server](https://github.com/Zuehlke/HouseOfCards/wiki/game-server)
 * [game-server-rest](https://github.com/Zuehlke/HouseOfCards/wiki/game-server-rest)
+
 # Project Management
 * [Task Management](https://github.com/Zuehlke/HouseOfCards/wiki/Task-Management)
 * [Continuous Integration](https://github.com/Zuehlke/HouseOfCards/wiki/CI)
