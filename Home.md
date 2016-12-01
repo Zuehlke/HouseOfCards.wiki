@@ -15,7 +15,7 @@
 * [Continuous Integration](https://github.com/Zuehlke/HouseOfCards/wiki/CI)
 
 # Appendix
-## Knowledge base
+## Knowledge Base
 * [Adding web dependencies (js) to project with maven](https://github.com/Zuehlke/HouseOfCards/wiki/Adding-web-dependencies-to-maven)
 * [Websockets with Spring Boot](https://github.com/Zuehlke/HouseOfCards/wiki/Websockets-with-Spring-Boot)
 
