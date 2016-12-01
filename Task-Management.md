@@ -50,5 +50,12 @@ There are only two status labels but four different statuses. This is explained 
 * **ready**
 
 # Waffle.io
-Waffle.io basically just provides a more practical representation of the GitHub issues.
+Waffle.io basically just provides a more practical representation of the GitHub issues.  
+Its main features are:
+* prioritize issues
+* assign estimated cost to issue
+* overview over issues divided by status
 
+# Statuses
+There are four columns in our Waffle.io board—each representing a status:
+* Backlog
