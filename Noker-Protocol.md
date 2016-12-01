@@ -103,10 +103,15 @@ not_folded_players: [
 }
 ```
 
+Use-cases:
+
+1. If a player that is not the active player sends a message, then a error message will be returned.
+
 ### /error
 Content:
 ```
 {
 errorMessage: ""
 }
+
 ```
