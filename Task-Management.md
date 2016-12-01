@@ -1,1 +1,1 @@
-Waffle.io: https://waffle.io/Zuehlke/HouseOfCards
+Tasks are managed as [GitHub issues](https://github.com/Zuehlke/HouseOfCards/issues). Additionally, we use [Waffle.io](https://waffle.io/Zuehlke/HouseOfCards) in order to ease the Scrum planning.
