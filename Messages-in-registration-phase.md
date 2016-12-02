@@ -33,7 +33,7 @@ Content:
 ```
 {
     infoMessage: "Registration confirmed",
-    playerName: ...,
+    playerName: "...",
     uuid: "123e4567-e89b-..."
 }
 ```
