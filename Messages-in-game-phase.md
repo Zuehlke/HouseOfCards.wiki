@@ -1,9 +1,14 @@
+## Overview
+
+![](https://github.com/Zuehlke/HouseOfCards/blob/master/screenshots/msgs_in_game_phase.png)
+
+## Game-server endpoints
+
 Preconditions:
 
 1. Registration is closed.
 2. Game has started.
 
-## Game-server endpoints
 ### /set
 Content:
 ```
