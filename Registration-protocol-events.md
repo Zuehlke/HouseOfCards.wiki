@@ -40,9 +40,3 @@ Content:
     errorMessage: "Registration closed"
 }
 ```
-# Game events
-
-Preconditions:
-
-1. Registration is closed.
-2. Game started.
