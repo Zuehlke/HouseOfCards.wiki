@@ -1,5 +1,8 @@
 This page describes the protocol which is used in the communication between the **server** and **bot**.
 
+* [Registration events](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-Protocol#registration-events)
+* [Game events](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-Protocol#game-events)
+
 # Registration events:
 
 Preconditions:
