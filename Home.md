@@ -1,5 +1,9 @@
 Welcome to the House of Cards Wiki! Here we document our progress and important technical details.
 
+# Architecture overview
+
+![](https://github.com/Zuehlke/HouseOfCards/raw/master/screenshots/architecture_overview.png)
+
 # Requirements
 ## Noker Game
 * [Rules](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-(Not-Quite-Poker))
