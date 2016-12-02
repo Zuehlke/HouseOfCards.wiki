@@ -3,7 +3,7 @@ Welcome to the House of Cards Wiki! Here we document our progress and important 
 # Requirements
 ## Noker Game
 * [Rules](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-(Not-Quite-Poker))
-* [Protocol](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-Protocol)
+* [Protocol for Bots](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-Protocol)
 
 # Design
 ## Responsibilities of Modules
