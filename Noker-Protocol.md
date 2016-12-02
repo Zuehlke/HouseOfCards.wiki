@@ -9,7 +9,7 @@ Preconditions:
 
 1. Registration is open.
 
-## Game-server endpoints:
+## Game-server endpoints
 ### /register
 Content:
 ```
