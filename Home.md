@@ -6,14 +6,6 @@ Welcome to the House of Cards Wiki! Here we document our progress and important 
 * [Protocol for Bots](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-Protocol)
 * [Protocol Live View](https://github.com/Zuehlke/HouseOfCards/wiki/Protocol:-Server-----Live-View)
 
-# Design
-## Responsibilities of Modules
-* [bot-domain](https://github.com/Zuehlke/HouseOfCards/wiki/bot-domain)
-* [bot-server](https://github.com/Zuehlke/HouseOfCards/wiki/bot-server)
-* [game-domain](https://github.com/Zuehlke/HouseOfCards/wiki/game-domain)
-* [game-server](https://github.com/Zuehlke/HouseOfCards/wiki/game-server)
-* [game-server-rest](https://github.com/Zuehlke/HouseOfCards/wiki/game-server-rest)
-
 # Project Management
 * [Task Management](https://github.com/Zuehlke/HouseOfCards/wiki/Task-Management)
 * [Continuous Integration](https://github.com/Zuehlke/HouseOfCards/wiki/CI)
