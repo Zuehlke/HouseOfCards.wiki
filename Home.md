@@ -12,6 +12,7 @@ Welcome to the House of Cards Wiki! Here we document our progress and important 
 # Project Management
 * [Task Management](https://github.com/Zuehlke/HouseOfCards/wiki/Task-Management)
 * [Continuous Integration](https://github.com/Zuehlke/HouseOfCards/wiki/CI)
+* [Project Structure](https://github.com/Zuehlke/HouseOfCards/wiki/Project-Structure)
 
 # Appendix
 ## Howtos
