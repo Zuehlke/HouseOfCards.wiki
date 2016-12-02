@@ -1,7 +1,7 @@
 ## Overview
 This page describes the communication between Server and Live View.
 
-There are basically two different phases:
+There are two different phases:
 
 1. Registration
 1. Live Game Displaying
