@@ -1,7 +1,7 @@
 Preconditions:
 
 1. Registration is closed.
-2. Game started.
+2. Game has started.
 
 ## Game-server endpoints
 ### /set
