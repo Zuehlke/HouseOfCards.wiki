@@ -38,6 +38,8 @@ Content:
 }
 ```
 
+The uuid is used for identification of the players during game phase.
+
 ### /error
 Content:
 ```
