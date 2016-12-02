@@ -3,7 +3,7 @@ This page describes the protocol which is used in the communication between the 
 * [Registration events](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-Protocol#registration-events)
 * [Game events](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-Protocol#game-events)
 
-# Registration events:
+# Registration events
 
 Preconditions:
 
@@ -54,7 +54,7 @@ Preconditions:
 1. Registration is closed.
 2. Game started.
 
-## Game-server endpoints:
+## Game-server endpoints
 ### /set
 Content:
 ```
