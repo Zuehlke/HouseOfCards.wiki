@@ -1,3 +1,5 @@
+Welcome to the House of Cards Wiki! Here we document our progress and important technical details.
+
 # Requirements
 ## Noker Game
 * [Rules](https://github.com/Zuehlke/HouseOfCards/wiki/Noker-(Not-Quite-Poker))
