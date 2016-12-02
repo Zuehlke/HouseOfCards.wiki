@@ -1,6 +1,6 @@
-Preconditions:
+## Overview
 
-1. Registration is open.
+
 
 ## Game-server endpoints
 ### /register
@@ -12,6 +12,11 @@ Content:
     playerName: "..."
 }
 ```
+
+Preconditions:
+
+1. Registration is open.
+
 Use-cases:
 
 1. If playerName is not set in register then a new name is generated and send back (via **/registration_info**) to the bot.
