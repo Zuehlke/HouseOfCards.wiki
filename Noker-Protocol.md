@@ -11,9 +11,9 @@ Preconditions:
 Content:
 ```
 {
-hostname: ...,
-port: ...,
-playerName: ...
+    hostname: "...",
+    port: ...,
+    playerName: "..."
 }
 ```
 Use-cases:
@@ -31,9 +31,9 @@ Use-cases:
 Content:
 ```
 {
-infoMessage: "Registration confirmed",
-playerName: ...,
-token: 83751
+    infoMessage: "Registration confirmed",
+    playerName: ...,
+    uuid: "123e4567-e89b-..."
 }
 ```
 
@@ -41,7 +41,7 @@ token: 83751
 Content:
 ```
 {
-errorMessage: "Registration closed"
+    errorMessage: "Registration closed"
 }
 ```
 # Game events
@@ -55,14 +55,18 @@ Preconditions:
 ### /set
 Content:
 ```
-token: 83751,
-amount: 25
+{
+    uuid: "123e4567-e89b-...",
+    amount: 25
+}
 ```
 
 ### /fold
 Content:
 ```
-token: 83751
+{
+    uuid: "123e4567-e89b-..."
+}
 ```
 
 ## Bot endpoints
@@ -71,13 +75,18 @@ token: 83751
 Content:
 ```
 {
-match_players: [
-  {name: "player1", stack: 200},
-  {name: "player2", stack: 200},
-  {name: "player3", stack: 200}
-],
-dealer: "player1",
-your_money: 200
+    match_players: [{
+        name: "player1",
+        stack: 200
+    }, {
+        name: "player2",
+        stack: 200
+    }, {
+        name: "player3",
+        stack: 200
+    }],
+    dealer: "player1",
+    your_money: 200
 }
 ```
 
@@ -85,12 +94,15 @@ your_money: 200
 Content:
 ```
 {
-round_number: 1,
-round_players: [
-   {name: player1, stack: 200},
-   {name: player2, stack: 200}
-],
-round_dealer: "player1"
+    round_number: 1,
+    round_players: [{
+        name: player1,
+        stack: 200
+    }, {
+        name: player2,
+        stack: 200
+    }],
+    round_dealer: "player1"
 }
 ```
 
@@ -100,14 +112,17 @@ round_dealer: "player1"
 Content:
 ```
 {
-minimum_set: 42,
-maximum_set: 200,
-pot: 320,
-your_cards: [7],
-active_players: [
-   {name: player1, stack: 200},
-   {name: player2, stack: 200}
-]
+    minimum_set: 42,
+    maximum_set: 200,
+    pot: 320,
+    your_cards: [7],
+    active_players: [{
+        name: player1,
+        stack: 200
+    }, {
+        name: player2,
+        stack: 200
+    }]
 }
 ```
 
@@ -115,8 +130,8 @@ active_players: [
 Content:
 ```
 {
-player: "player1",
-amount: 25
+    player: "player1",
+    amount: 25
 }
 ```
 
@@ -124,7 +139,7 @@ amount: 25
 Content:
 ```
 {
-player: "player1"
+    player: "player1"
 }
 ```
 
@@ -132,7 +147,7 @@ player: "player1"
 Content:
 ```
 {
-NO CONTENT
+    NO CONTENT
 }
 ```
 
@@ -140,10 +155,11 @@ NO CONTENT
 Content:
 ```
 {
-cards: [
-{player1: 6, 8},
-{player2: 11, 13}
-]
+    cards: [{
+        player1: [6, 8]
+    }, {
+        player2: [11, 13]
+    }]
 }
 ```
 
@@ -155,8 +171,8 @@ Use-cases:
 Content:
 ```
 {
-pot: 840,
-winners: [player1]
+    pot: 840,
+    winners: [player1]
 }
 ```
 
