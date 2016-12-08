@@ -1,1 +1,1 @@
-Welcome to the House of Cards Wiki!
+Go to **[Documentation](https://zuehlke.github.io/HouseOfCards/)** for further infos.
